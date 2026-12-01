@@ -1,0 +1,10 @@
+# The link check plugin's texts, English. A site overrides them in its own app/localization.en.yml.
+link_check:
+  title: "Broken links"
+  never: "Not checked yet. The links are checked once a day; a developer can start it now with ./lapis links:check."
+  summary: "Links checked: {$links}, broken: {$broken} ({$checked})."
+  how: "The links in the pages' texts and the link settings are checked once a day. Fix one on its page, and it is gone from the list after the next check."
+  not_found: "No such page or file on this site."
+  gone: "The page is gone (HTTP {$status})."
+  unreachable: "The site cannot be reached."
+  every_page: "On every page (a global block)"

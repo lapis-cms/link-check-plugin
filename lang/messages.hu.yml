@@ -1,0 +1,10 @@
+# A linkellenőrző plugin szövegei, magyarul. Egy site a saját app/localization.hu.yml-jében írja felül őket.
+link_check:
+  title: "Hibás linkek"
+  never: "Még nem volt ellenőrzés. A linkek naponta egyszer ellenőrződnek; egy fejlesztő most is elindíthatja: ./lapis links:check."
+  summary: "Ellenőrzött linkek: {$links}, hibás: {$broken} ({$checked})."
+  how: "Az oldalak szövegeiben és a link-beállításokban lévő linkek naponta egyszer ellenőrződnek. Javítsd az oldalán, és a következő ellenőrzés után eltűnik a listából."
+  not_found: "Nincs ilyen oldal vagy fájl ezen a site-on."
+  gone: "Az oldal megszűnt (HTTP {$status})."
+  unreachable: "Az oldal nem érhető el."
+  every_page: "Minden oldalon (globális blokk)"
