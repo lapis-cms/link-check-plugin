@@ -25,6 +25,7 @@ Another site that answers 401, 403, 429 or a server error is not reported: that 
 - **More → Broken links** in the toolbar: each broken address, why, and the pages it is on (a link to each).
 - **`./lapis doctor`**: `ok` when none is broken, `warn` with the count when some are, `info` before the first check.
 - **`./lapis links:check`** prints the same, and keeps the report in `storage/link-check.json`.
+- **MCP tools (Lapis CMS 1.3+)**: when `./lapis mcp` or `POST /_lapis/mcp` is enabled, exposes `link_check_report` (read-only, returns the latest saved report) and `link_check_run` (admin-only `settings` ability, runs a fresh check and saves the report).
 
 Fix a link on its page, and it leaves the list after the next check.
 
