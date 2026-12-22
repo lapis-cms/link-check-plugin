@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.0 – 2026-12-22
 
 - Added MCP (Model Context Protocol) tool support for Lapis CMS 1.3+: `link_check_report` (read-only) and `link_check_run` (admin-only).
 - Bumped `lapis/cms` requirement to `^1.3`.
