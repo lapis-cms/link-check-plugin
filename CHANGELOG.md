@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1 – 2026-12-23
+
+- Remove the Composer advisory exception and test with the patched Tempest 3.x branch.
+- Audit dependencies weekly, pin GitHub Actions and verify Packagist updates after each release.
+
 ## 1.1.0 – 2026-12-22
 
 - Added MCP (Model Context Protocol) tool support for Lapis CMS 1.3+: `link_check_report` (read-only) and `link_check_run` (admin-only).
