@@ -1,6 +1,6 @@
 # Lapis link check
 
-A broken link report for [Lapis CMS](https://lapis-cms.dev): the links editors put on the site are checked once a day, and the broken ones are listed in the toolbar (More → Broken links), each with the pages it is on.
+Find broken links on your [Lapis CMS](https://lapis-cms.dev) site. The plugin checks links added by editors once a day. Open **More → Broken links** to see which pages need an update.
 
 ```bash
 composer require lapis/link-check
@@ -29,4 +29,4 @@ Another site that answers 401, 403, 429 or a server error is not reported: that 
 
 Fix a link on its page, and it leaves the list after the next check.
 
-The texts are under `link_check.*` (English and Hungarian included); a site changes them in its own `app/localization.<locale>.yml`.
+The plugin includes English and Hungarian translations. To change the wording, override `link_check.*` in `app/localization.<locale>.yml`.
